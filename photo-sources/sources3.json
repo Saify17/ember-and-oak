@@ -1,0 +1,126 @@
+{
+  "hero": {
+    "query": "bbq brisket plate",
+    "results": [
+      {
+        "file": "hero.jpg",
+        "bytes": 276050,
+        "title": "Mmm... Crockpot BBQ Brisket",
+        "license": "by",
+        "source": "https://www.flickr.com/photos/7927684@N03/8857074135",
+        "creator": "jeffreyw"
+      },
+      {
+        "file": "hero-alt.jpg",
+        "bytes": 201408,
+        "title": "Family-style Meat Plate at the Salt Lick BBQ",
+        "license": "by",
+        "source": "https://www.flickr.com/photos/14812197@N00/6144156329",
+        "creator": "vxla"
+      }
+    ]
+  },
+  "sheet-cake": {
+    "query": "chocolate cake slice",
+    "results": [
+      {
+        "file": "sheet-cake.jpg",
+        "bytes": 152994,
+        "title": "Chocolate cake slice",
+        "license": "by-sa",
+        "source": "https://www.flickr.com/photos/15302763@N04/3159641584",
+        "creator": "alexanderward12"
+      },
+      {
+        "file": "sheet-cake-alt.jpg",
+        "bytes": 154833,
+        "title": "Chocolate Cake Slice",
+        "license": "by",
+        "source": "https://www.flickr.com/photos/14052937@N04/22011162965",
+        "creator": "Leslie Richards"
+      }
+    ]
+  },
+  "gal-burger2": {
+    "query": "burger fries basket",
+    "results": [
+      {
+        "file": "gal-burger2.jpg",
+        "bytes": 157079,
+        "title": "Fried Chicken",
+        "license": "by",
+        "source": "https://www.flickr.com/photos/48041244@N05/15444528825",
+        "creator": "insatiablemunch"
+      },
+      {
+        "file": "gal-burger2-alt.jpg",
+        "bytes": 215347,
+        "title": "Ambrosia Burger with Fries and Tea",
+        "license": "by",
+        "source": "https://www.flickr.com/photos/7633518@N08/46701203512",
+        "creator": "sarahstierch"
+      }
+    ]
+  },
+  "gal-carving": {
+    "query": "roast beef slices plate",
+    "results": [
+      {
+        "file": "gal-carving.jpg",
+        "error": "HTTP Error 410: Gone",
+        "title": "world's best-tasting grilled eggplant",
+        "source": "https://www.flickr.com/photos/73645804@N00/2521086434"
+      },
+      {
+        "file": "gal-carving-alt.jpg",
+        "bytes": 145137,
+        "title": "Freedom Loaf with Protein Fries and Peas",
+        "license": "by",
+        "source": "https://www.flickr.com/photos/65126889@N04/6050429526",
+        "creator": "super_luminal"
+      }
+    ]
+  },
+  "gal-interior3": {
+    "query": "rustic restaurant interior",
+    "results": [
+      {
+        "file": "gal-interior3.jpg",
+        "bytes": 280410,
+        "title": "Grand Canyon Lodge North Rim 0093",
+        "license": "by",
+        "source": "https://www.flickr.com/photos/50693818@N08/5572290848",
+        "creator": "Grand Canyon NPS"
+      },
+      {
+        "file": "gal-interior3-alt.jpg",
+        "bytes": 363872,
+        "title": "Grand Canyon Lodge North Rim 0443",
+        "license": "by",
+        "source": "https://www.flickr.com/photos/50693818@N08/5572291426",
+        "creator": "Grand Canyon NPS"
+      }
+    ]
+  },
+  "gal-pit": {
+    "query": "barbecue pit smoker fire",
+    "results": [
+      {
+        "file": "gal-pit.jpg",
+        "bytes": 213577,
+        "title": "Spooney's Bar-Be-Que 6",
+        "license": "by",
+        "source": "https://www.flickr.com/photos/25257922@N07/5034091977",
+        "creator": "Southern Foodways Alliance"
+      },
+      {
+        "file": "gal-pit-alt.jpg",
+        "bytes": 197359,
+        "title": "Spooney's Bar-Be-Que 7",
+        "license": "by",
+        "source": "https://www.flickr.com/photos/25257922@N07/5034091589",
+        "creator": "Southern Foodways Alliance"
+      }
+    ]
+  }
+}
