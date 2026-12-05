@@ -1,0 +1,237 @@
+{
+  "hero": {
+    "query": "smoked brisket board platter",
+    "results": []
+  },
+  "deal-feast": {
+    "query": "bbq platter brisket ribs",
+    "results": [
+      {
+        "file": "deal-feast.jpg",
+        "bytes": 242923,
+        "title": "BBQ done Right (Pecan Lodge, Dallas, TX)",
+        "license": "by-sa",
+        "source": "https://www.flickr.com/photos/77887212@N00/37126365431",
+        "creator": "Chasqui (Luis Tamayo)"
+      },
+      {
+        "file": "deal-feast-alt.jpg",
+        "bytes": 209581,
+        "title": "Old Carolina Barbeque Company",
+        "license": "by",
+        "source": "https://www.flickr.com/photos/22324943@N00/2634695833",
+        "creator": "reynolds.james.e"
+      }
+    ]
+  },
+  "deal-gameday": {
+    "query": "buffalo chicken wings platter",
+    "results": [
+      {
+        "file": "deal-gameday.jpg",
+        "bytes": 165114,
+        "title": "Trio Platter @ Chili's Grill and Bar",
+        "license": "by-sa",
+        "source": "https://www.flickr.com/photos/25117919@N06/7168693326",
+        "creator": "m4sh.3d"
+      },
+      {
+        "file": "deal-gameday-alt.jpg",
+        "bytes": 161606,
+        "title": "Frontera sharing platter",
+        "license": "by-nd",
+        "source": "https://www.flickr.com/photos/50496541@N03/5639578455",
+        "creator": "TummyRumble"
+      }
+    ]
+  },
+  "grilled-salmon": {
+    "query": "grilled salmon plate restaurant",
+    "results": [
+      {
+        "file": "grilled-salmon.jpg",
+        "bytes": 91689,
+        "title": "Grilled Salmon",
+        "license": "by",
+        "source": "https://www.flickr.com/photos/34128007@N04/14745629127",
+        "creator": "Prayitno / Thank you for (12 millions +) view"
+      },
+      {
+        "file": "grilled-salmon-alt.jpg",
+        "bytes": 123856,
+        "title": "Grilled Salmon",
+        "license": "by",
+        "source": "https://www.flickr.com/photos/34128007@N04/16802375986",
+        "creator": "Prayitno / Thank you for (12 millions +) view"
+      }
+    ]
+  },
+  "loaded-fries": {
+    "query": "cheese fries bowl",
+    "results": [
+      {
+        "file": "loaded-fries.jpg",
+        "bytes": 101259,
+        "title": "Cheese Fries",
+        "license": "by",
+        "source": "https://www.flickr.com/photos/15923063@N00/478864756",
+        "creator": "CarbonNYC [in SF!]"
+      },
+      {
+        "file": "loaded-fries-alt.jpg",
+        "bytes": 146047,
+        "title": "Fish burger and Chips - Frying Pan Inn",
+        "license": "by-sa",
+        "source": "https://www.flickr.com/photos/10559879@N00/2737903173",
+        "creator": "avlxyz"
+      }
+    ]
+  },
+  "cornbread": {
+    "query": "cornbread muffins basket",
+    "results": [
+      {
+        "file": "cornbread.jpg",
+        "error": "HTTP Error 404: Not Found",
+        "title": "basket o muffins",
+        "source": "https://www.flickr.com/photos/32148693@N04/3503428446"
+      },
+      {
+        "file": "cornbread-alt.jpg",
+        "bytes": 169005,
+        "title": "'The Bread Basket'",
+        "license": "by-nd",
+        "source": "https://www.flickr.com/photos/54201263@N00/5503609137",
+        "creator": "Tavallai"
+      }
+    ]
+  },
+  "craft-lemonade": {
+    "query": "homemade lemonade glass",
+    "results": [
+      {
+        "file": "craft-lemonade.jpg",
+        "error": "HTTP Error 404: Not Found",
+        "title": "We sit in the shade and drink lemonade",
+        "source": "https://www.flickr.com/photos/62356799@N06/9230445157"
+      },
+      {
+        "file": "craft-lemonade-alt.jpg",
+        "bytes": 127211,
+        "title": "Strawberry Lemonade (7.365)",
+        "license": "by",
+        "source": "https://www.flickr.com/photos/76991932@N00/5914072267",
+        "creator": "twodolla"
+      }
+    ]
+  },
+  "sheet-cake": {
+    "query": "texas sheet cake",
+    "results": []
+  },
+  "gal-slicing": {
+    "query": "carving roast beef board",
+    "results": [
+      {
+        "file": "gal-slicing.jpg",
+        "bytes": 119849,
+        "title": "Oscar Mayer Carving Board Roast Beef & Grilled Onions",
+        "license": "by",
+        "source": "https://www.flickr.com/photos/92382806@N00/5179811233",
+        "creator": "Elizabeth/Table4Five"
+      },
+      {
+        "file": "gal-slicing-alt.jpg",
+        "bytes": 166387,
+        "title": "Oscar Mayer Carving Board Roast Beef & Grilled Onions (5179811233)",
+        "license": "by",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=37181668",
+        "creator": "Elizabeth from Lansing, MI, USA"
+      }
+    ]
+  },
+  "gal-burger": {
+    "query": "gourmet burger restaurant plate",
+    "results": [
+      {
+        "file": "gal-burger.jpg",
+        "bytes": 133527,
+        "title": "Gourmet Burger",
+        "license": "by",
+        "source": "https://www.flickr.com/photos/98506817@N00/2966751188",
+        "creator": "convex02l"
+      },
+      {
+        "file": "gal-burger-alt.jpg",
+        "bytes": 200817,
+        "title": "House Salad KCI_1407",
+        "license": "by",
+        "source": "https://www.flickr.com/photos/62558987@N07/11741034054",
+        "creator": "kurmanstaff"
+      }
+    ]
+  },
+  "gal-dessert": {
+    "query": "apple pie slice plate",
+    "results": [
+      {
+        "file": "gal-dessert.jpg",
+        "bytes": 167519,
+        "title": "Dutch Apple Pie",
+        "license": "by",
+        "source": "https://www.flickr.com/photos/71804876@N00/5698347608",
+        "creator": "mrwynd"
+      },
+      {
+        "file": "gal-dessert-alt.jpg",
+        "bytes": 177144,
+        "title": "Apple Chocolate Mousse Pavlos way:-) IMG_0444",
+        "license": "by",
+        "source": "https://www.flickr.com/photos/15216811@N06/5468866047",
+        "creator": "Nicola since 1972"
+      }
+    ]
+  },
+  "gal-board": {
+    "query": "barbecue brisket ribs board",
+    "results": []
+  },
+  "coleslaw2": {
+    "query": "coleslaw side dish bowl",
+    "results": [
+      {
+        "file": "coleslaw2.jpg",
+        "bytes": 150634,
+        "title": "Beef Burger In Kota Kinabalu, Malaysia",
+        "license": "by",
+        "source": "https://www.flickr.com/photos/26978304@N08/7194550166",
+        "creator": "thienzieyung"
+      },
+      {
+        "file": "coleslaw2-alt.jpg",
+        "bytes": 161117,
+        "title": "SUPER SHRIMP AT SINGLETON'S SEAFOOD SHACK",
+        "license": "by",
+        "source": "https://www.flickr.com/photos/23295039@N02/11020491256",
+        "creator": "bob194156"
+      }
+    ]
+  },
+  "banana-pudding2": {
+    "query": "banana pudding cup whipped cream",
+    "results": [
+      {
+        "file": "banana-pudding2.jpg",
+        "bytes": 267600,
+        "title": "FRANK'S DESERT AT BILLY GENE'S",
+        "license": "by",
+        "source": "https://www.flickr.com/photos/88611824@N00/4016164099",
+        "creator": "mrbill78636"
+      }
+    ]
+  },
+  "gal-interior2": {
+    "query": "rustic restaurant dining room empty",
+    "results": []
+  }
+}
